@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_tpb_config_form" model="ir.ui.view">
+        <field name="name">tpb.config.form</field>
+        <field name="model">tpb.config</field>
+        <field name="arch" type="xml">
+            <form string="Konfigurasi CEISA">
+                <header>
+                    <button name="action_test_connection" string="Test Connection &amp; Get Token" type="object" class="oe_highlight"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+
+                    <group>
+                        <group string="Environment">
+                            <field name="environment" widget="radio"/>
+                        </group>
+                        <group string="Credential">
+                            <field name="username"/>
+                            <field name="password" password="True"/>
+                            <field name="api_key"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Endpoint URL">
+                            <group string="Development (Sandbox)">
+                                <field name="base_url_dev"/>
+                                <field name="token_url_dev"/>
+                            </group>
+                            <group string="Demo / UAT">
+                                <field name="base_url_demo"/>
+                                <field name="token_url_demo"/>
+                            </group>
+                            <group string="Production">
+                                <field name="base_url_prod"/>
+                                <field name="token_url_prod"/>
+                            </group>
+                        </page>
+                        <page string="Token Info">
+                            <group>
+                                <field name="access_token"/>
+                                <field name="token_expiry"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_tpb_config_tree" model="ir.ui.view">
+        <field name="name">tpb.config.tree</field>
+        <field name="model">tpb.config</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="environment"/>
+                <field name="username"/>
+                <field name="token_expiry"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_tpb_config" model="ir.actions.act_window">
+        <field name="name">Konfigurasi API</field>
+        <field name="res_model">tpb.config</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+          <p class="o_view_nocontent_smiling_face">
+            Buat Konfigurasi Koneksi CEISA Baru
+          </p>
+        </field>
+    </record>
+
+
+
+</odoo>

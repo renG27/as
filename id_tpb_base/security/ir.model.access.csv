@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_tpb_config,tpb.config,model_tpb_config,base.group_user,1,1,1,1
+access_tpb_referensi,tpb.referensi,model_tpb_referensi,base.group_user,1,1,1,1
+access_tpb_abstract_header,tpb.abstract.header,model_tpb_abstract_header,base.group_user,1,0,0,0
+access_tpb_abstract_pernyataan,tpb.abstract.pernyataan,model_tpb_abstract_pernyataan,base.group_user,1,0,0,0

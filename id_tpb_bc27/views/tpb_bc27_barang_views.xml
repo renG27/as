@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_tpb_bc27_bahan_baku_form" model="ir.ui.view">
+        <field name="name">tpb.bc27.bahan.baku.form</field>
+        <field name="model">tpb.bc27.bahan.baku</field>
+        <field name="arch" type="xml">
+            <form string="Input Bahan Baku">
+                <sheet>
+                    <group>
+                        <group string="Dokumen Asal">
+                            <field name="asal_bahan_baku" readonly="1" force_save="1"/>
+                            <field name="kode_dokumen_asal_id" options="{'no_create': True}"/>
+                            <field name="kantor_asal_id" options="{'no_create': True}"/>
+                            <field name="nomor_aju_asal"/>
+                            <field name="nomor_daftar_asal"/>
+                            <field name="tanggal_daftar_asal"/>
+                            <field name="seri_barang_asal"/>
+                        </group>
+                        <group string="Detail Barang">
+                            <field name="hs_code"/>
+                            <field name="uraian"/>
+                            <field name="kode_barang"/>
+                            <field name="jumlah_satuan"/>
+                            <field name="satuan_id" options="{'no_create': True}"/>
+                            <field name="cif"/>
+                            <field name="harga_penyerahan"/>
+                        </group>
+                    </group>
+                    <footer>
+                        <button string="Simpan" special="save" class="btn-primary"/>
+                        <button string="Batal" special="cancel" class="btn-secondary"/>
+                    </footer>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_add_bb_import" model="ir.actions.act_window">
+        <field name="name">Tambah Bahan Baku Import</field>
+        <field name="res_model">tpb.bc27.bahan.baku</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="view_tpb_bc27_bahan_baku_form"/>
+        <field name="context">{'default_asal_bahan_baku': '0', 'default_barang_id': active_id}</field>
+    </record>
+
+    <record id="action_add_bb_lokal" model="ir.actions.act_window">
+        <field name="name">Tambah Bahan Baku Lokal</field>
+        <field name="res_model">tpb.bc27.bahan.baku</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="view_tpb_bc27_bahan_baku_form"/>
+        <field name="context">{'default_asal_bahan_baku': '1', 'default_barang_id': active_id}</field>
+    </record>
+
+    <record id="view_tpb_bc27_barang_form" model="ir.ui.view">
+        <field name="name">tpb.bc27.barang.form</field>
+        <field name="model">tpb.bc27.barang</field>
+        <field name="arch" type="xml">
+            <form string="Detail Barang">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="uraian" class="oe_edit_only"/>
+                        <h1><field name="uraian" placeholder="Uraian Barang..."/></h1>
+                    </div>
+                    <group>
+                        <group string="Identifikasi">
+                            <field name="seri_barang"/>
+                            <field name="product_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="hs_code"/>
+                            <field name="kode_barang"/>
+                            <field name="merk"/>
+                            <field name="tipe"/>
+                            <field name="ukuran"/>
+                            <field name="spesifikasi_lain"/>
+                        </group>
+                        <group string="Kuantitas &amp; Nilai">
+                            <label for="jumlah_satuan"/>
+                            <div class="o_row">
+                                <field name="jumlah_satuan"/>
+                                <field name="satuan_id" options="{'no_open': True, 'no_create': True}"/>
+                            </div>
+                            <field name="netto"/>
+                            <field name="nilai_cif"/>
+                            <field name="cif_rupiah"/>
+                            <field name="harga_penyerahan"/>
+                        </group>
+                    </group>
+                    
+                    <notebook>
+                        <page string="Bahan Baku (Dokumen Asal)">
+                            <div class="mb-2">
+                                <button name="%(action_add_bb_import)d" string="+ BB Import" type="action" class="btn-primary me-2"/>
+                                <button name="%(action_add_bb_lokal)d" string="+ BB Lokal" type="action" class="btn-secondary"/>
+                            </div>
+                            
+                            <field name="bahan_baku_ids">
+                                <tree editable="bottom" create="0">
+                                    <field name="asal_bahan_baku" readonly="1"/>
+                                    <field name="kode_dokumen_asal_id"/>
+                                    <field name="nomor_aju_asal"/>
+                                    <field name="uraian"/>
+                                    <field name="jumlah_satuan"/>
+                                    <field name="cif" sum="Total"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>

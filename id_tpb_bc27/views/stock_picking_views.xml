@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_picking_form_inherit_tpb" model="ir.ui.view">
+        <field name="name">stock.picking.form.inherit.tpb</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Bea Cukai" attrs="{'invisible': [('tpb_bc27_id', '=', False)]}">
+                    <group>
+                        <group>
+                            <field name="tpb_bc27_id"/>
+                            <field name="beacukai_state" widget="badge" 
+                                   decoration-success="beacukai_state == 'done'"
+                                   decoration-info="beacukai_state == 'sent'"/>
+                        </group>
+                        <group>
+                            <field name="nomor_aju_bc"/>
+                            <field name="nomor_daftar_bc"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

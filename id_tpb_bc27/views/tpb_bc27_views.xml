@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_tpb_bc27_tree" model="ir.ui.view">
+        <field name="name">tpb.bc27.tree</field>
+        <field name="model">tpb.bc27</field>
+        <field name="arch" type="xml">
+            <tree decoration-info="state == 'draft'" decoration-success="state == 'done'" decoration-danger="state == 'reject'">
+                <field name="nomor_aju" decoration-bf="1"/>
+                <field name="nomor_bc" optional="show"/>
+                <field name="tanggal_bc" optional="show"/>
+                <field name="jenis_bc27" widget="badge"/>
+                <field name="cif" sum="Total CIF"/>
+                <field name="state" widget="badge" decoration-info="state == 'sent'" decoration-success="state == 'done'"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_tpb_bc27_form" model="ir.ui.view">
+        <field name="name">tpb.bc27.form</field>
+        <field name="model">tpb.bc27</field>
+        <field name="arch" type="xml">
+            <form string="Dokumen BC 2.7">
+                <header>
+                    <button name="action_generate_nomor_aju" string="Generate No Aju" type="object" class="oe_highlight" states="draft"/>
+                    <button name="action_kirim_ceisa" string="Kirim ke CEISA" type="object" class="btn-primary" states="ready"/>
+                    <button name="action_cek_status" string="Cek Status" type="object" class="btn-info" states="sent,done"/>
+                    <button name="action_create_wh_in" string="Create WH In" type="object" class="btn-warning" 
+                            attrs="{'invisible': ['|', '|', ('jenis_bc27', '!=', 'masuk'), ('state', 'not in', ['sent','done','ready']), ('picking_id', '!=', False)]}"/>
+                    <button name="action_create_wh_out" string="Create WH Out" type="object" class="btn-warning" 
+                            attrs="{'invisible': ['|', '|', ('jenis_bc27', '!=', 'keluar'), ('state', 'not in', ['sent','done','ready']), ('picking_out_id', '!=', False)]}"/>
+                    
+                    <field name="state" widget="statusbar" statusbar_visible="draft,ready,sent,done"/>
+                </header>
+                <sheet>
+                    <field name="picking_id" invisible="1"/>
+                    <field name="picking_out_id" invisible="1"/>
+                    <field name="picking_count" invisible="1"/>
+                    <field name="purchase_id" invisible="1"/>
+                    <field name="jenis_bc27" invisible="1"/>
+
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_picking" type="object" class="oe_stat_button" icon="fa-truck" attrs="{'invisible': [('picking_count', '=', 0)]}">
+                            <field name="picking_count" widget="statinfo" string="Transfer"/>
+                        </button>
+                    </div>
+
+                    <div class="oe_title">
+                        <label for="nomor_aju" class="oe_edit_only"/>
+                        <h1><field name="nomor_aju" readonly="1"/></h1>
+                    </div>
+
+                    <group col="4" class="alert alert-success" role="alert" attrs="{'invisible': [('state', '!=', 'done')]}">
+                        <field name="nomor_bc"/>
+                        <field name="tanggal_bc"/>
+                    </group>
+
+                    <group>
+                        <group string="Data Pabean">
+                            <field name="jenis_bc27" widget="radio" options="{'horizontal': True}"/>
+                            <field name="kantor_pabean_asal_id" options="{'no_create': True}"/>
+                            <field name="jenis_tpb_asal_id" options="{'no_create': True}"/>
+                            <separator/>
+                            <field name="kantor_pabean_tujuan_id" options="{'no_create': True}"/>
+                            <field name="jenis_tpb_tujuan_id" options="{'no_create': True}"/>
+                        </group>
+                        <group string="Nilai &amp; Berat">
+                            <field name="valuta_id" options="{'no_create': True}"/>
+                            <field name="ndpbm"/>
+                            <field name="cif"/>
+                            <field name="harga_penyerahan"/>
+                            <field name="bruto"/>
+                            <field name="netto"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Entitas">
+                            <field name="entitas_ids">
+                                <tree>
+                                    <field name="tipe_entitas"/>
+                                    <field name="partner_id"/>
+                                    <field name="nama"/>
+                                    <field name="alamat"/>
+                                </tree>
+                            </field>
+                        </page>
+
+                        <page string="Barang">
+                            <field name="barang_ids" context="{'form_view_ref': 'id_tpb_bc27.view_tpb_bc27_barang_form'}">
+                                <tree>
+                                    <field name="seri_barang"/>
+                                    <field name="product_id"/>
+                                    <field name="uraian"/>
+                                    <field name="jumlah_satuan"/>
+                                    <field name="satuan_id"/>
+                                    <field name="nilai_cif" sum="Total CIF"/>
+                                </tree>
+                            </field>
+                        </page>
+                        
+                        <page string="Dokumen">
+                            <field name="dokumen_ids">
+                                <tree editable="bottom">
+                                    <field name="kode_dokumen_id"/>
+                                    <field name="nomor_dokumen"/>
+                                    <field name="tanggal_dokumen"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Logistik">
+                            <group>
+                                <field name="kemasan_ids"><tree editable="bottom"><field name="jenis_kemasan_id"/><field name="jumlah"/></tree></field>
+                                <field name="kontainer_ids"><tree editable="bottom"><field name="nomor"/><field name="ukuran_id"/></tree></field>
+                            </group>
+                        </page>
+                         <page string="Pernyataan">
+                            <group><field name="kota_ttd"/><field name="tanggal_ttd"/><field name="nama_ttd"/><field name="jabatan_ttd"/></group>
+                        </page>
+                        <page string="Log API" groups="base.group_no_one">
+                            <field name="respon_ceisa" nolabel="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_tpb_bc27" model="ir.actions.act_window">
+        <field name="name">Dokumen BC 2.7</field>
+        <field name="res_model">tpb.bc27</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="menu_tpb_bc27_action" name="BC 2.7 (TPB-TPB)" parent="id_tpb_base.tpb_menu_root" action="action_tpb_bc27" sequence="20"/>
+
+</odoo>

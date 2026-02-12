@@ -1,0 +1,299 @@
+<odoo>
+<data noupdate="1">
+<record id="ref_default_kat_1" model="tpb.referensi">
+<field name="kategori_index">1</field>
+<field name="code">DEF1</field>
+<field name="name">DEFAULT - Referensi Asal Barang</field>
+</record>
+<record id="ref_default_kat_2" model="tpb.referensi">
+<field name="kategori_index">2</field>
+<field name="code">DEF2</field>
+<field name="name">DEFAULT - Referensi Asal Barang FTZ</field>
+</record>
+<record id="ref_default_kat_3" model="tpb.referensi">
+<field name="kategori_index">3</field>
+<field name="code">DEF3</field>
+<field name="name">DEFAULT - Referensi Bank</field>
+</record>
+<record id="ref_default_kat_4" model="tpb.referensi">
+<field name="kategori_index">4</field>
+<field name="code">DEF4</field>
+<field name="name">DEFAULT - Referensi Cara Angkut</field>
+</record>
+<record id="ref_default_kat_5" model="tpb.referensi">
+<field name="kategori_index">5</field>
+<field name="code">DEF5</field>
+<field name="name">DEFAULT - Referensi Cara Bayar</field>
+</record>
+<record id="ref_default_kat_6" model="tpb.referensi">
+<field name="kategori_index">6</field>
+<field name="code">DEF6</field>
+<field name="name">DEFAULT - Referensi Cara Dagang</field>
+</record>
+<record id="ref_default_kat_7" model="tpb.referensi">
+<field name="kategori_index">7</field>
+<field name="code">DEF7</field>
+<field name="name">DEFAULT - Referensi Daerah Asal</field>
+</record>
+<record id="ref_default_kat_8" model="tpb.referensi">
+<field name="kategori_index">8</field>
+<field name="code">DEF8</field>
+<field name="name">DEFAULT - Referensi Dokumen</field>
+</record>
+<record id="ref_default_kat_9" model="tpb.referensi">
+<field name="kategori_index">9</field>
+<field name="code">DEF9</field>
+<field name="name">DEFAULT - Referensi Entitas</field>
+</record>
+<record id="ref_default_kat_10" model="tpb.referensi">
+<field name="kategori_index">10</field>
+<field name="code">DEF10</field>
+<field name="name">DEFAULT - Referensi Fasilitas</field>
+</record>
+<record id="ref_default_kat_11" model="tpb.referensi">
+<field name="kategori_index">11</field>
+<field name="code">DEF11</field>
+<field name="name">DEFAULT - Referensi Fasilitas Tarif</field>
+</record>
+<record id="ref_default_kat_12" model="tpb.referensi">
+<field name="kategori_index">12</field>
+<field name="code">DEF12</field>
+<field name="name">DEFAULT - Referensi Ijin</field>
+</record>
+<record id="ref_default_kat_13" model="tpb.referensi">
+<field name="kategori_index">13</field>
+<field name="code">DEF13</field>
+<field name="name">DEFAULT - Referensi Incoterm</field>
+</record>
+<record id="ref_default_kat_14" model="tpb.referensi">
+<field name="kategori_index">14</field>
+<field name="code">DEF14</field>
+<field name="name">DEFAULT - Referensi Jenis API</field>
+</record>
+<record id="ref_default_kat_15" model="tpb.referensi">
+<field name="kategori_index">15</field>
+<field name="code">DEF15</field>
+<field name="name">DEFAULT - Referensi Jenis Ekspor</field>
+</record>
+<record id="ref_default_kat_16" model="tpb.referensi">
+<field name="kategori_index">16</field>
+<field name="code">DEF16</field>
+<field name="name">DEFAULT - Referensi Jenis Identitas</field>
+</record>
+<record id="ref_default_kat_17" model="tpb.referensi">
+<field name="kategori_index">17</field>
+<field name="code">DEF17</field>
+<field name="name">DEFAULT - Referensi Jenis Jaminan</field>
+</record>
+<record id="ref_default_kat_18" model="tpb.referensi">
+<field name="kategori_index">18</field>
+<field name="code">DEF18</field>
+<field name="name">DEFAULT - Referensi Jenis Kemasan</field>
+</record>
+<record id="ref_default_kat_19" model="tpb.referensi">
+<field name="kategori_index">19</field>
+<field name="code">DEF19</field>
+<field name="name">DEFAULT - Referensi Jenis Kontainer</field>
+</record>
+<record id="ref_default_kat_20" model="tpb.referensi">
+<field name="kategori_index">20</field>
+<field name="code">DEF20</field>
+<field name="name">DEFAULT - Referensi Jenis Transaksi Perdagangan</field>
+</record>
+<record id="ref_default_kat_21" model="tpb.referensi">
+<field name="kategori_index">21</field>
+<field name="code">DEF21</field>
+<field name="name">DEFAULT - Referensi Jenis Pengangkutan</field>
+</record>
+<record id="ref_default_kat_22" model="tpb.referensi">
+<field name="kategori_index">22</field>
+<field name="code">DEF22</field>
+<field name="name">DEFAULT - Referensi Jenis PIB / Prosedur</field>
+</record>
+<record id="ref_default_kat_23" model="tpb.referensi">
+<field name="kategori_index">23</field>
+<field name="code">DEF23</field>
+<field name="name">DEFAULT - Referensi Kode Jenis Impor</field>
+</record>
+<record id="ref_default_kat_24" model="tpb.referensi">
+<field name="kategori_index">24</field>
+<field name="code">DEF24</field>
+<field name="name">DEFAULT - Referensi Jenis Pungutan</field>
+</record>
+<record id="ref_default_kat_25" model="tpb.referensi">
+<field name="kategori_index">25</field>
+<field name="code">DEF25</field>
+<field name="name">DEFAULT - Referensi Jenis Tanda Pengaman</field>
+</record>
+<record id="ref_default_kat_26" model="tpb.referensi">
+<field name="kategori_index">26</field>
+<field name="code">DEF26</field>
+<field name="name">DEFAULT - Referensi Jenis Tarif</field>
+</record>
+<record id="ref_default_kat_27" model="tpb.referensi">
+<field name="kategori_index">27</field>
+<field name="code">DEF27</field>
+<field name="name">DEFAULT - Referensi Jenis TPB</field>
+</record>
+<record id="ref_default_kat_28" model="tpb.referensi">
+<field name="kategori_index">28</field>
+<field name="code">DEF28</field>
+<field name="name">DEFAULT - Referensi Jenis VD</field>
+</record>
+<record id="ref_default_kat_29" model="tpb.referensi">
+<field name="kategori_index">29</field>
+<field name="code">DEF29</field>
+<field name="name">DEFAULT - Referensi Kantor</field>
+</record>
+<record id="ref_default_kat_30" model="tpb.referensi">
+<field name="kategori_index">30</field>
+<field name="code">DEF30</field>
+<field name="name">DEFAULT - Referensi Kategori Ekspor</field>
+</record>
+<record id="ref_default_kat_31" model="tpb.referensi">
+<field name="kategori_index">31</field>
+<field name="code">DEF31</field>
+<field name="name">DEFAULT - Referensi Komoditi Cukai</field>
+</record>
+<record id="ref_default_kat_32" model="tpb.referensi">
+<field name="kategori_index">32</field>
+<field name="code">DEF32</field>
+<field name="name">DEFAULT - Referensi Kategori Barang</field>
+</record>
+<record id="ref_default_kat_33" model="tpb.referensi">
+<field name="kategori_index">33</field>
+<field name="code">DEF33</field>
+<field name="name">DEFAULT - Referensi Kategori Keluar FTZ</field>
+</record>
+<record id="ref_default_kat_34" model="tpb.referensi">
+<field name="kategori_index">34</field>
+<field name="code">DEF34</field>
+<field name="name">DEFAULT - Referensi Kategori Konsolidator</field>
+</record>
+<record id="ref_default_kat_35" model="tpb.referensi">
+<field name="kategori_index">35</field>
+<field name="code">DEF35</field>
+<field name="name">DEFAULT - Referensi Kategori Masuk FTZ</field>
+</record>
+<record id="ref_default_kat_36" model="tpb.referensi">
+<field name="kategori_index">36</field>
+<field name="code">DEF36</field>
+<field name="name">DEFAULT - Referensi Kondisi Barang</field>
+</record>
+<record id="ref_default_kat_37" model="tpb.referensi">
+<field name="kategori_index">37</field>
+<field name="code">DEF37</field>
+<field name="name">DEFAULT - Referensi Lokasi Bayar</field>
+</record>
+<record id="ref_default_kat_38" model="tpb.referensi">
+<field name="kategori_index">38</field>
+<field name="code">DEF38</field>
+<field name="name">DEFAULT - Referensi Negara</field>
+</record>
+<record id="ref_default_kat_39" model="tpb.referensi">
+<field name="kategori_index">39</field>
+<field name="code">DEF39</field>
+<field name="name">DEFAULT - Referensi Respon</field>
+</record>
+<record id="ref_default_kat_40" model="tpb.referensi">
+<field name="kategori_index">40</field>
+<field name="code">DEF40</field>
+<field name="name">DEFAULT - Referensi Satuan Barang</field>
+</record>
+<record id="ref_default_kat_41" model="tpb.referensi">
+<field name="kategori_index">41</field>
+<field name="code">DEF41</field>
+<field name="name">DEFAULT - Referensi Spesifikasi Khusus</field>
+</record>
+<record id="ref_default_kat_42" model="tpb.referensi">
+<field name="kategori_index">42</field>
+<field name="code">DEF42</field>
+<field name="name">DEFAULT - Referensi Spesifikasi Khusus Detail</field>
+</record>
+<record id="ref_default_kat_43" model="tpb.referensi">
+<field name="kategori_index">43</field>
+<field name="code">DEF43</field>
+<field name="name">DEFAULT - Referensi Status</field>
+</record>
+<record id="ref_default_kat_44" model="tpb.referensi">
+<field name="kategori_index">44</field>
+<field name="code">DEF44</field>
+<field name="name">DEFAULT - Referensi Status Pengusaha</field>
+</record>
+<record id="ref_default_kat_45" model="tpb.referensi">
+<field name="kategori_index">45</field>
+<field name="code">DEF45</field>
+<field name="name">DEFAULT - Referensi Tipe Kontainer</field>
+</record>
+<record id="ref_default_kat_46" model="tpb.referensi">
+<field name="kategori_index">46</field>
+<field name="code">DEF46</field>
+<field name="name">DEFAULT - Referensi Tujuan Pemasukan</field>
+</record>
+<record id="ref_default_kat_47" model="tpb.referensi">
+<field name="kategori_index">47</field>
+<field name="code">DEF47</field>
+<field name="name">DEFAULT - Referensi Tujuan Pengeluaran</field>
+</record>
+<record id="ref_default_kat_48" model="tpb.referensi">
+<field name="kategori_index">48</field>
+<field name="code">DEF48</field>
+<field name="name">DEFAULT - Referensi Tujuan Pengiriman</field>
+</record>
+<record id="ref_default_kat_49" model="tpb.referensi">
+<field name="kategori_index">49</field>
+<field name="code">DEF49</field>
+<field name="name">DEFAULT - Referensi Tutup Pu</field>
+</record>
+<record id="ref_default_kat_50" model="tpb.referensi">
+<field name="kategori_index">50</field>
+<field name="code">DEF50</field>
+<field name="name">DEFAULT - Referensi Ukuran Kontainer</field>
+</record>
+<record id="ref_default_kat_51" model="tpb.referensi">
+<field name="kategori_index">51</field>
+<field name="code">DEF51</field>
+<field name="name">DEFAULT - Referensi Valuta</field>
+</record>
+<record id="ref_default_kat_52" model="tpb.referensi">
+<field name="kategori_index">52</field>
+<field name="code">DEF52</field>
+<field name="name">DEFAULT - Barang Kiriman - Jenis Aju</field>
+</record>
+<record id="ref_default_kat_53" model="tpb.referensi">
+<field name="kategori_index">53</field>
+<field name="code">DEF53</field>
+<field name="name">DEFAULT - Barang Kiriman - Kode Jenis PIBK</field>
+</record>
+<record id="ref_default_kat_54" model="tpb.referensi">
+<field name="kategori_index">54</field>
+<field name="code">DEF54</field>
+<field name="name">DEFAULT - Barang Kiriman - Jenis Aju CN FTZ</field>
+</record>
+<record id="ref_default_kat_55" model="tpb.referensi">
+<field name="kategori_index">55</field>
+<field name="code">DEF55</field>
+<field name="name">DEFAULT - Barang Kiriman - Kode Jenis PIBK CN FTZ</field>
+</record>
+<record id="ref_default_kat_56" model="tpb.referensi">
+<field name="kategori_index">56</field>
+<field name="code">DEF56</field>
+<field name="name">DEFAULT - Barang Kiriman - Kategori Barang Kiriman</field>
+</record>
+<record id="ref_default_kat_57" model="tpb.referensi">
+<field name="kategori_index">57</field>
+<field name="code">DEF57</field>
+<field name="name">DEFAULT - Barang Kiriman - Kondisi Barang</field>
+</record>
+<record id="ref_default_kat_58" model="tpb.referensi">
+<field name="kategori_index">58</field>
+<field name="code">DEF58</field>
+<field name="name">DEFAULT - Barang Kiriman - Badan Usaha Penerima dan Pengirim</field>
+</record>
+<record id="ref_default_kat_59" model="tpb.referensi">
+<field name="kategori_index">59</field>
+<field name="code">DEF59</field>
+<field name="name">DEFAULT - Barang Kiriman - Kode Status</field>
+</record>
+</data>
+</odoo>

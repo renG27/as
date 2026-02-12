@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="tpb_menu_root" 
+              name="Bea Cukai" 
+              web_icon="id_tpb_base,static/description/icon.png" 
+              sequence="10"/>
+
+    <menuitem id="tpb_menu_master_data" 
+              name="Master Data" 
+              parent="tpb_menu_root" 
+              sequence="90"/>
+        
+        <menuitem id="menu_tpb_referensi_action" 
+                  name="Referensi Pabean"
+                  parent="tpb_menu_master_data" 
+                  action="action_tpb_referensi" 
+                  sequence="10"/>
+
+    <menuitem id="tpb_menu_config" 
+              name="Konfigurasi" 
+              parent="tpb_menu_root" 
+              sequence="100"/>
+        
+        <menuitem id="menu_tpb_config_action" 
+                  name="Koneksi CEISA"
+                  parent="tpb_menu_config" 
+                  action="action_tpb_config" 
+                  sequence="10"/>
+
+</odoo>
